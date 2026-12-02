@@ -15,7 +15,7 @@ Backend Developer, AI Agentic Engineer y SDET especializado en arquitecturas esc
 
 <br />
 
-[![Descargar CV (PDF)](https://img.shields.io/badge/📄_Descargar-CV_(PDF)-e50914?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./docs/CV_Marttin_Roman_T_v04_261030.pdf)
+[![Descargar CV (PDF)](https://img.shields.io/badge/📄_Descargar-CV_(PDF)-e50914?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./docs/CV_Marttin_Roman_T_Av00_261117.pdf)
 [![Portafolio Web](https://img.shields.io/badge/🌐_Portafolio-marttinroman.github.io-007acc?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marttinroman.github.io)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-marttinroman-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marttinroman)
 [![Email](https://img.shields.io/badge/✉️_Email-marttinroman%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marttinroman@gmail.com)
