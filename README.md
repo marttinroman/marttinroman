@@ -123,16 +123,94 @@ Click on any of the three pillars to explore in-depth methodologies, architectur
 
 <div align="center">
 
-<!-- Dark Mode Graphics (automatic theme switch) -->
-<a href="https://github.com/marttinroman#gh-dark-mode-only">
-  <img src="https://github-readme-stats.vercel.app/api?username=marttinroman&show_icons=true&theme=radical&hide_border=true&count_private=true#gh-dark-mode-only" alt="GitHub Stats Dark" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marttinroman&layout=compact&theme=radical&hide_border=true#gh-dark-mode-only" alt="Top Languages Dark" />
+<!-- 1. Stats Card & 2. Top Languages Card -->
+<a href="https://github.com/marttinroman">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api?username=marttinroman&show_icons=true&theme=dark_github&hide_border=true&count_private=true" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api?username=marttinroman&show_icons=true&theme=light_github&hide_border=true&count_private=true" alt="Marttin Roman's GitHub Stats" />
+  </picture>
+</a>
+<a href="https://github.com/marttinroman">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=marttinroman&layout=compact&langs_count=6&theme=dark_github&hide_border=true" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=marttinroman&layout=compact&langs_count=6&theme=light_github&hide_border=true" alt="Marttin Roman's Top Languages" />
+  </picture>
 </a>
 
-<!-- Light Mode Graphics (automatic theme switch) -->
-<a href="https://github.com/marttinroman#gh-light-mode-only">
-  <img src="https://github-readme-stats.vercel.app/api?username=marttinroman&show_icons=true&theme=default&hide_border=true&count_private=true#gh-light-mode-only" alt="GitHub Stats Light" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marttinroman&layout=compact&theme=default&hide_border=true#gh-light-mode-only" alt="Top Languages Light" />
+<br />
+
+<!-- 3. WakaTime Card -->
+<a href="https://wakatime.com/@8197e02d-2f8d-4be4-999f-2be55beab587">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/wakatime?username=8197e02d-2f8d-4be4-999f-2be55beab587&langs_count=6&theme=dark_github&hide_border=true" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/wakatime?username=8197e02d-2f8d-4be4-999f-2be55beab587&langs_count=6&theme=light_github&hide_border=true" alt="Marttin Roman's WakaTime Stats" />
+  </picture>
+</a>
+
+<!-- 6. Customized Extended Stats Card -->
+<a href="https://github.com/marttinroman">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/?username=marttinroman&show_icons=true&theme=radical&rank_icon=github&include_all_commits=true&custom_title=Marttin's+Extended+Stats&number_format=long&show=prs_merged_percentage,prs_reviewed&hide_border=true" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/?username=marttinroman&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Marttin's+Extended+Stats&number_format=long&show=prs_merged_percentage,prs_reviewed&hide_border=true" alt="Marttin Roman's Customized Extended Stats" />
+  </picture>
+</a>
+
+</div>
+
+### 📌 Featured Repositories
+
+<div align="center">
+
+<!-- 4. Pin Repo Cards -->
+<a href="https://github.com/marttinroman/autonomous-qa-engine">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=autonomous-qa-engine&theme=dark_github_repocard" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=autonomous-qa-engine&theme=light_github_repocard" alt="autonomous-qa-engine" />
+  </picture>
+</a>
+<a href="https://github.com/marttinroman/ai-vector-validation-suite">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=ai-vector-validation-suite&theme=dark_github_repocard" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=ai-vector-validation-suite&theme=light_github_repocard" alt="ai-vector-validation-suite" />
+  </picture>
+</a>
+<a href="https://github.com/marttinroman/visual-regression-engine">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=visual-regression-engine&theme=dark_github_repocard" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=visual-regression-engine&theme=light_github_repocard" alt="visual-regression-engine" />
+  </picture>
+</a>
+<a href="https://github.com/marttinroman/api-performance-harness">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=api-performance-harness&theme=dark_github_repocard" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=api-performance-harness&theme=light_github_repocard" alt="api-performance-harness" />
+  </picture>
+</a>
+<a href="https://github.com/marttinroman/e2e-framework-boilerplate">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=e2e-framework-boilerplate&theme=dark_github_repocard" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=e2e-framework-boilerplate&theme=light_github_repocard" alt="e2e-framework-boilerplate" />
+  </picture>
+</a>
+<a href="https://github.com/marttinroman/marttinroman.github.io">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=marttinroman.github.io&theme=dark_github_repocard" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=marttinroman&repo=marttinroman.github.io&theme=light_github_repocard" alt="marttinroman.github.io" />
+  </picture>
+</a>
+
+</div>
+
+### 📝 Featured Gist
+
+<div align="center">
+
+<!-- 5. Gist Card -->
+<a href="https://gist.github.com/marttinroman/a183ffe01042162bb9153befc18d0cb4">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/gist?id=a183ffe01042162bb9153befc18d0cb4&theme=dark_github_repocard" media="(prefers-color-scheme: dark)" />
+    <img src="https://github-stats-extended.vercel.app/api/gist?id=a183ffe01042162bb9153befc18d0cb4&theme=light_github_repocard" alt="Shift-Left Quality Gate & Agentic AI Evaluation Blueprint Gist" />
+  </picture>
 </a>
 
 </div>
